@@ -1,0 +1,359 @@
+/* ==========================
+   GOOGLE FONT & RESET
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    overflow-x:hidden;
+}
+
+body{
+    background:#070b17;
+    color:#fff;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* ==========================
+   BACKGROUND GLOW
+========================== */
+
+.background{
+    position:fixed;
+    inset:0;
+    z-index:-5;
+    overflow:hidden;
+}
+
+.background span{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(140px);
+}
+
+.background span:nth-child(1){
+    width:450px;
+    height:450px;
+    background:#2b59ff;
+    top:-120px;
+    left:-120px;
+    opacity:.45;
+}
+
+.background span:nth-child(2){
+    width:400px;
+    height:400px;
+    background:#00d5ff;
+    bottom:-120px;
+    right:-120px;
+    opacity:.35;
+}
+
+.background span:nth-child(3){
+    width:300px;
+    height:300px;
+    background:#8b5cf6;
+    top:40%;
+    left:45%;
+    opacity:.20;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+
+
+/* ==========================
+   COMMON SECTION
+========================== */
+
+section{
+
+    width:100%;
+
+    padding:120px 10%;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:70px;
+
+    color:#00d5ff;
+
+    position:relative;
+
+}
+
+.section-title::after{
+
+    content:"";
+
+    width:80px;
+
+    height:4px;
+
+    background:#00d5ff;
+
+    display:block;
+
+    margin:15px auto;
+
+    border-radius:50px;
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:180px 10%;
+
+}
+.hero-left{
+
+    max-width:850px;
+
+}
+.hero-left{
+
+    flex:1;
+
+}
+
+.hero-right{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hello{
+
+    color:#00d5ff;
+
+    font-size:22px;
+
+    margin-bottom:15px;
+
+}
+
+.hero h1{
+
+    font-size:72px;
+
+    line-height:1.1;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1 span{
+
+    color:#00d5ff;
+
+}
+
+.hero h2{
+
+    color:#a9b3ff;
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+    min-height:45px;
+
+}
+
+.hero-text{
+
+    max-width:560px;
+
+    line-height:1.9;
+
+    color:#d8d8d8;
+
+    margin-bottom:35px;
+
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn,
+.btn2{
+
+    padding:15px 34px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.btn{
+
+    background:#00d5ff;
+
+    color:#111;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px #00d5ff;
+
+}
+
+.btn2{
+
+    border:2px solid #00d5ff;
+
+    color:#fff;
+
+}
+
+.btn2:hover{
+
+    background:#00d5ff;
+
+    color:#111;
+
+}
+
+/* ==========================
+   PROFILE CARD
+========================== */
+
+.profile-card{
+
+    width:360px;
+
+    height:450px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 0 45px rgba(0,213,255,.25);
+
+    overflow:hidden;
+
+}
+
+.profile-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+/* ==========================
+   GLASS CARD
+========================== */
+
+.glass{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    backdrop-filter:blur(20px);
+
+    line-height:1.9;
+
+    color:#ddd;
+
+}
+/* ==========================
+   CURSOR GLOW
+========================== */
+
+.cursor-glow{
+
+    position:fixed;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:radial-gradient(circle,
+    rgba(0,213,255,.25) 0%,
+    rgba(0,213,255,.12) 35%,
+    transparent 75%);
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+
+    z-index:-1;
+
+    transition:transform .08s linear;
+
+}
